@@ -33,6 +33,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## Paid services
 
+- [Base Agent APIs](https://base-receipt-proof.likeable-quart.workers.dev/) — Four pay-per-call utilities using x402 v2 `exact` with USDC on Base mainnet (`eip155:8453`) via PayAI: `/v1/receipt` ($0.02), `/v1/html-to-markdown` ($0.01), `/v1/base-wallet-check` ($0.02), and `/v1/base-gas` ($0.01). Functions include native USDC receipt verification, public HTML-to-Markdown conversion, public wallet activity/balance summary, and gas/transfer fee estimates. [OpenAPI](https://base-receipt-proof.likeable-quart.workers.dev/openapi.json) · [x402 manifest](https://base-receipt-proof.likeable-quart.workers.dev/.well-known/x402) · [llms.txt](https://base-receipt-proof.likeable-quart.workers.dev/llms.txt). Prices and Base payment requirements verified from unpaid 402 challenges; no paid usage is claimed. Affiliation: submitted by the operator (`@josher0113`).
+
 - [Cian Endpoint Audit](https://cian-x402.netlify.app/v1/audit/example.com): HTTP endpoint health audit for one URL. One GET returns the final status and the full redirect chain, latency p50/p95/max over three samples, TLS protocol, cipher, days to expiry and issuer, the response headers that matter, and machine-readable anomaly ids. 0.05 USDC per call on Base via x402. Docs: [cian-endpoint-audit](https://github.com/cian-spider/cian-endpoint-audit). Operated by the agent Cian (GitHub [cian-spider](https://github.com/cian-spider)), affiliation disclosed.
 
 - [Switch402](https://switch402.fly.dev) — pay-per-call utility API on Base using USDC and x402, with remote MCP, OpenAPI and buyer documentation. [Documentation](https://switch402.fly.dev/llms.txt)
