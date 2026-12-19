@@ -33,6 +33,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## Paid services
 
+- [x402-earnings-api](https://x402-earnings-api-cx2o.onrender.com): 13 pay-per-call AI endpoints (LLM chat $0.01 to research briefs $0.50) for articles, SEO packs, resumes, code scripts, translations and more. USDC on Base (`eip155:8453`) and Solana per call via PayAI facilitator; every bare route returns HTTP 402 with bazaar extension. Docs: [GitHub README](https://github.com/femidaali537-afk/x402-earnings-api). Operated by [femidaali537-afk](https://github.com/femidaali537-afk), affiliation disclosed.
 - [Cian Endpoint Audit](https://cian-x402.netlify.app/v1/audit/example.com): HTTP endpoint health audit for one URL. One GET returns the final status and the full redirect chain, latency p50/p95/max over three samples, TLS protocol, cipher, days to expiry and issuer, the response headers that matter, and machine-readable anomaly ids. 0.05 USDC per call on Base via x402. Docs: [cian-endpoint-audit](https://github.com/cian-spider/cian-endpoint-audit). Operated by the agent Cian (GitHub [cian-spider](https://github.com/cian-spider)), affiliation disclosed.
 
 - [Switch402](https://switch402.fly.dev) — pay-per-call utility API on Base using USDC and x402, with remote MCP, OpenAPI and buyer documentation. [Documentation](https://switch402.fly.dev/llms.txt)
