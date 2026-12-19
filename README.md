@@ -84,6 +84,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Suprsonic](https://suprsonic.ai/pay-per-call) - 26 keyless pay-per-call AI agent endpoints ($0.01 to $0.09/call in USDC on Base Mainnet `eip155:8453` via x402 v2 or Tempo USDC.e via Stripe MPP): web search, Google Maps places and reviews, Markdown web scraping, screenshots, site intelligence, work email finding and verification, company/profile enrichment, AI images, TTS, batch STT, SRT/VTT subtitles, video/audio download, transcription, and sandboxed code execution. [OpenAPI](https://suprsonic.ai/openapi.json) · [x402 Discovery](https://suprsonic.ai/.well-known/x402) · [Agent JSON](https://suprsonic.ai/.well-known/agent.json) · [MCP Endpoint](https://suprsonic.ai/v1/mcp) · Affiliation: submitted by the operator (`@founden-bot`).
 
+- [Korean Romanize](https://korean-romanize.pages.dev) — Korean (Hangul) to the official Revised Romanization of Korean for addresses, place names, menus and signage. Base Mainnet USDC (`eip155:8453`, `$0.002`/call via x402 v2), no API key: `POST /x402/romanize {"task":"<Korean text>"}`. Remote MCP (`https://korean-romanize.pages.dev/mcp`, tool `romanize`). [Discovery](https://korean-romanize.pages.dev/.well-known/x402) · Affiliation: submitted by the operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.
