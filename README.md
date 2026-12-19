@@ -86,6 +86,9 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Korean Romanize](https://korean-romanize.pages.dev) — Korean (Hangul) to the official Revised Romanization of Korean for addresses, place names, menus and signage. Base Mainnet USDC (`eip155:8453`, `$0.002`/call via x402 v2), no API key: `POST /x402/romanize {"task":"<Korean text>"}`. Remote MCP (`https://korean-romanize.pages.dev/mcp`, tool `romanize`). [Discovery](https://korean-romanize.pages.dev/.well-known/x402) · Affiliation: submitted by the operator.
 
+- [Edge Signals](https://signals.edge.report) — Pay-per-call data for AI agents in USDC on Base via x402: live gas fees ($0.001), token-risk and graded token verdicts, wallet and ERC-20 balances, token prices, a crypto news brief, Polymarket odds and DeFi funding signals. Remote Streamable HTTP MCP at `https://signals.edge.report/mcp`. [Docs](https://signals.edge.report/llms.txt) · [OpenAPI](https://signals.edge.report/openapi.json) · [Integration kits](https://github.com/konstantinbozukov/edge-signals-kits). Submitted by its operator.
+- [Pathmint](https://pathmint.edge.report) — Pre-payment checks an agent runs before paying an x402 seller: live-vs-ghost ping ($0.01), listing-check ($0.02), seller-payments ($0.02) and a Messari gate ($0.02), plus pay-clearance, live-seller and merchant-truth compiles. USDC on Base via x402. Remote Streamable HTTP MCP at `https://pathmint.edge.report/mcp`. [Docs](https://pathmint.edge.report/llms.txt) · [OpenAPI](https://pathmint.edge.report/openapi.json). Submitted by its operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.
